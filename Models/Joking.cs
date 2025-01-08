@@ -1,0 +1,14 @@
+﻿namespace JokesApp.Models
+{
+    public class Joking
+    {
+        public int Id { get; set; }
+        public string JokeQuestion { get; set; }
+        public string JokeAnswer { get; set; }
+
+        public Joking()
+        {
+            
+        }
+    }
+}
